@@ -32,13 +32,13 @@ tspan.muted {
     </mask>
   </defs>
   <g mask="url(#mask)">
-    <rect x="0.0" y="0" width="125.44512700239912" height="8" fill="#dea584"/>
-    <rect x="125.44512700239912" y="0" width="59.21052245513521" height="8" fill="#00ADD8"/>
-    <rect x="184.65564945753434" y="0" width="30.391232526228382" height="8" fill="#3178c6"/>
-    <rect x="215.04688198376272" y="0" width="23.928589941327832" height="8" fill="#701516"/>
-    <rect x="238.97547192509055" y="0" width="10.091827463345789" height="8" fill="#41b883"/>
-    <rect x="249.06729938843634" y="0" width="5.938906227230183" height="8" fill="#89e051"/>
-    <rect x="255.00620561566652" y="0" width="44.99379438433348" height="8" fill="#EDEDED"/>
+    <rect x="0.0" y="0" width="125.44414549487564" height="8" fill="#dea584"/>
+    <rect x="125.44414549487564" y="0" width="59.21005918027833" height="8" fill="#00ADD8"/>
+    <rect x="184.65420467515398" y="0" width="30.390994739204807" height="8" fill="#3178c6"/>
+    <rect x="215.0451994143588" y="0" width="23.92840271930005" height="8" fill="#701516"/>
+    <rect x="238.97360213365883" y="0" width="10.091748502888596" height="8" fill="#41b883"/>
+    <rect x="249.06535063654744" y="0" width="5.938859760051405" height="8" fill="#89e051"/>
+    <rect x="255.00421039659884" y="0" width="44.99578960340118" height="8" fill="#EDEDED"/>
   </g>
   <circle cx="5.0" cy="21" r="5" fill="#dea584"/>
   <text x="20.0" y="21" dominant-baseline="middle">
